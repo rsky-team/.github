@@ -1,0 +1,6 @@
+# Keep the "open a blank issue" escape hatch; flip to false to force a template.
+blank_issues_enabled: true
+# contact_links:
+#   - name: rsky-team docs
+#     url: https://github.com/rsky-team/.github
+#     about: Conventions, CI, and release flow for rsky-team repos.
