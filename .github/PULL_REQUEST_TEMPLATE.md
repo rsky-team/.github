@@ -2,18 +2,15 @@
 
 <!-- What does this PR do, and why? -->
 
-## Type of change
+## Release impact
 
-<!--
-The PR *title* drives the release, because it becomes the squash-merge commit:
-  fix:  → patch        feat: → minor        feat!/fix!/BREAKING CHANGE: → major
-  chore / docs / ci / refactor / test / style → no release
--->
+The release is decided by this PR's **title** (it becomes the squash commit) —
+nothing in this template affects it:
 
-- [ ] `fix:` — bug fix (patch)
-- [ ] `feat:` — new feature (minor)
-- [ ] Breaking change (`!` or `BREAKING CHANGE:` footer)
-- [ ] No release (`chore` / `docs` / `ci` / `refactor` / `test` / `style`)
+- `fix:` → patch · `feat:` → minor · `feat!:` / `fix!:` / `BREAKING CHANGE:` → major
+- `chore` / `docs` / `ci` / `refactor` / `test` / `style` → no release
+
+A PR-title check enforces a valid Conventional Commit before merge.
 
 ## Checklist
 
