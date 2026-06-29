@@ -1,0 +1,18 @@
+name: Reusable PR Title
+
+# Shared PR-title check for rsky-team repos. Enforces that the PR title is a
+# valid Conventional Commit — with squash-merge the title becomes the commit,
+# which is the sole input to the release flow, so a mistyped title would
+# silently produce no release. Callers trigger it on pull_request events.
+on:
+  workflow_call: {}
+
+jobs:
+  lint-title:
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: read
+    steps:
+      - uses: amannn/action-semantic-pull-request@v5
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
