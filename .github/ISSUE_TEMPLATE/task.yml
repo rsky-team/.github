@@ -1,0 +1,32 @@
+name: Task
+description: Work users won't notice, such as a refactor, docs, CI or a dependency update
+title: "chore: "
+type: Task
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Change the `chore: ` prefix to `refactor: `, `docs: `, `ci: ` or `test: ` if one fits better.
+        Set **Priority**, **Effort**, assignee and parent issue in the sidebar, not in the text.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What needs doing, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+    validations:
+      required: false

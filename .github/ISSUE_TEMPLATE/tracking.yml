@@ -1,0 +1,47 @@
+name: Epic
+description: A goal too big for one issue, split into sub-issues that can span repos
+title: "epic: "
+type: Epic
+body:
+  - type: markdown
+    attributes:
+      value: |
+        After you create the epic, add its stories, tasks and bugs with **Create sub-issue**. GitHub then tracks progress for you.
+        Set **Priority**, dates and assignee in the sidebar, not in the text.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What will be true when this is finished, and why does it matter?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: The main pieces of work, and the repos they touch.
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      description: When can the epic be closed?
+      placeholder: |
+        - [ ] All sub-issues are closed
+        - [ ] ...
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Dependencies and context
+      description: Blockers, risks, designs, links.
+    validations:
+      required: false
