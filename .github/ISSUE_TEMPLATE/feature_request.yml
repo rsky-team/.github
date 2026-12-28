@@ -1,7 +1,19 @@
-name: Feature request
-description: Propose a change or new capability
+name: Story / feature
+description: New or changed behavior that a user or another service will notice
+title: "feat: "
+type: Feature
 labels: ["feature"]
 body:
+  - type: markdown
+    attributes:
+      value: Set **Priority**, **Effort**, dates, assignee and parent issue in the sidebar, not in the text.
+  - type: textarea
+    id: story
+    attributes:
+      label: User story
+      placeholder: As a <role>, I want <capability>, so that <benefit>.
+    validations:
+      required: false
   - type: textarea
     id: problem
     attributes:
@@ -14,16 +26,27 @@ body:
     attributes:
       label: Proposed solution
     validations:
+      required: false
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      description: Results someone can check. The story is done when all of them hold.
+      placeholder: |
+        - [ ] Given ..., when ..., then ...
+        - [ ] ...
+    validations:
       required: true
   - type: textarea
-    id: alternatives
+    id: out-of-scope
     attributes:
-      label: Alternatives considered
+      label: Out of scope
     validations:
       required: false
   - type: textarea
     id: context
     attributes:
       label: Additional context
+      description: Alternatives considered, designs, links, related issues.
     validations:
       required: false

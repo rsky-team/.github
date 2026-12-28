@@ -1,7 +1,12 @@
-name: Bug report
-description: Report a defect in an rsky-team service
+name: Bug
+description: Something is broken or behaves differently than it should
+title: "fix: "
+type: Bug
 labels: ["bug"]
 body:
+  - type: markdown
+    attributes:
+      value: Set **Priority**, **Effort**, assignee and parent issue in the sidebar, not in the text.
   - type: textarea
     id: what-happened
     attributes:
@@ -25,18 +30,37 @@ body:
       label: Expected behavior
     validations:
       required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: How bad the effect is. How soon to fix it is the Priority field.
+      options:
+        - Critical (data loss, security, or service down)
+        - Major (a main function is broken, no workaround)
+        - Minor (broken, but there is a workaround)
+        - Trivial (cosmetic)
+    validations:
+      required: true
   - type: input
     id: version
     attributes:
-      label: Version / commit
+      label: Affected version
       description: Tag, release, or commit SHA where you saw this.
     validations:
       required: false
   - type: textarea
-    id: context
+    id: environment
     attributes:
-      label: Environment & logs
-      description: OS, Python version, relevant logs or stack traces.
+      label: Environment
+      description: Where it happens (local, staging, production), OS, runtime versions.
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Relevant logs or stack traces. Remove secrets and personal data first.
       render: shell
     validations:
       required: false

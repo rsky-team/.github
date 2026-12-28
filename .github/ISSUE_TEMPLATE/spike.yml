@@ -1,0 +1,46 @@
+name: Spike
+description: A timeboxed investigation that ends in an answer or a decision
+title: "spike: "
+type: Task
+body:
+  - type: markdown
+    attributes:
+      value: Set **Priority**, **Effort**, assignee and parent issue in the sidebar, not in the text.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question to answer
+      description: What do we need to find out, and which decision or issue is waiting for it?
+    validations:
+      required: true
+  - type: input
+    id: timebox
+    attributes:
+      label: Timebox
+      description: When to stop, even without a full answer.
+      placeholder: 2 days
+    validations:
+      required: true
+  - type: textarea
+    id: approach
+    attributes:
+      label: Approach
+      description: What to try, measure or read.
+    validations:
+      required: false
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected outcome
+      description: What exists when the spike ends, and where the answer is recorded.
+      placeholder: |
+        - [ ] Decision recorded in ...
+        - [ ] Follow-up issues created
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+    validations:
+      required: false
